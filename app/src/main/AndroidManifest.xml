@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.lab">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Màn hình Lab 1: Mở lên đầu tiên -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Màn hình Lab 2: Mở sau khi đăng ký -->
+        <activity
+            android:name=".Lab2Activity"
+            android:exported="false" />
+
+        <!-- Màn hình Lab 3: Chi tiết sinh viên -->
+        <activity
+            android:name=".Lab3DetailActivity"
+            android:exported="false"
+            android:label="@string/lab3_title" />
+
+        <!-- Màn hình Lab 4: Giao diện & Theme -->
+        <activity
+            android:name=".Lab4ThemeActivity"
+            android:exported="false"
+            android:label="@string/lab4_title" />
+
+        <!-- Màn hình Lab 5: UI State — Khóa học -->
+        <activity
+            android:name=".Lab5UiStateActivity"
+            android:exported="false"
+            android:label="@string/lab5_title" />
+
+    </application>
+
+</manifest>
